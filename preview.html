@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MabaOS Banner</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    background:#f8faff;
+    font-family:'Poppins',sans-serif;
+}
+
+.banner{
+
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+    background:
+    radial-gradient(circle at top left,#dfe8ff 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#d7e1ff 0%,transparent 35%),
+    #f8faff;
+}
+
+/* blob kiri */
+.blob-left{
+    position:absolute;
+    width:450px;
+    height:450px;
+    background:#e8efff;
+    border-radius:50%;
+    top:-200px;
+    left:-120px;
+}
+
+/* blob kanan */
+.blob-right{
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:#e8efff;
+    border-radius:50%;
+    bottom:-260px;
+    right:-150px;
+}
+
+.logo-wrapper{
+    text-align:center;
+    animation:float 4s ease-in-out infinite;
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+}
+
+.cap{
+    font-size:70px;
+}
+
+.maba{
+    font-size:120px;
+    font-weight:800;
+    color:#102c6b;
+    letter-spacing:-3px;
+}
+
+.os{
+    color:#6d87ff;
+}
+
+.line{
+    width:340px;
+    height:6px;
+
+    margin:10px auto 0;
+
+    background:linear-gradient(
+    90deg,
+    #6d87ff,
+    #b5c4ff
+    );
+
+    border-radius:20px;
+}
+
+.subtitle{
+
+    margin-top:18px;
+
+    font-size:22px;
+    font-weight:500;
+
+    color:#6d87ff;
+
+    letter-spacing:1px;
+}
+
+/* titik dekorasi */
+.dots{
+    position:absolute;
+    width:120px;
+    height:120px;
+
+    background-image:
+    radial-gradient(
+    #c7d3ff 2px,
+    transparent 2px
+    );
+
+    background-size:20px 20px;
+}
+
+.dots.top{
+    top:40px;
+    right:50px;
+}
+
+.dots.bottom{
+    bottom:40px;
+    left:50px;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+
+<div class="blob-left"></div>
+<div class="blob-right"></div>
+
+<div class="dots top"></div>
+<div class="dots bottom"></div>
+
+<div class="logo-wrapper">
+
+<div class="logo">
+
+<div class="cap">🎓</div>
+
+<div class="maba">
+Maba<span class="os">OS</span>
+</div>
+
+</div>
+
+<div class="line"></div>
+
+<div class="subtitle">
+Your First-Year Success System
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
